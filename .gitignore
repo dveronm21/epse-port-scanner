@@ -1,0 +1,16 @@
+build/
+dist/
+*.exe
+*.dll
+*.pyd
+__pycache__/
+*.pyc
+*.pyo
+*.spec
+data/*.json
+data/*.csv
+*.log
+.DS_Store
+Thumbs.db
+venv/
+.venv/
